@@ -6,8 +6,8 @@ Slidev deck for the talk:
 by Giorgio Galassi. Intermediate–advanced, 40-min slot (25-min cut defined in the vault notes).
 
 ## Source of truth
-- Abstract, positioning, demo tiers, open items: `~/second-brain/drafts/pieces/2026-06-15-angular-webmcp/talk/`
-- Source article: `~/second-brain/published/pieces/2026-06-15-angular-webmcp/medium/article.md`
+- Abstract, positioning, demo tiers, open items: `~/Desktop/ggprojects/content/drafts/pieces/2026-06-15-angular-webmcp/talk/`
+- Source article: `~/Desktop/ggprojects/content/published/pieces/2026-06-15-angular-webmcp/medium/article.md`
 - Vault status: `~/second-brain/projects/talk-webmcp/status.md`
 
 ## Positioning (do not drift)
